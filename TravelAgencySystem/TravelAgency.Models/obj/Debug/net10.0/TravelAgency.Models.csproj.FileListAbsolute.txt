@@ -1,0 +1,12 @@
+/home/Monstero/Projects/Semester_2/KPI/TravelAgencySystem/TravelAgency.Models/bin/Debug/net10.0/TravelAgency.Models.deps.json
+/home/Monstero/Projects/Semester_2/KPI/TravelAgencySystem/TravelAgency.Models/bin/Debug/net10.0/TravelAgency.Models.dll
+/home/Monstero/Projects/Semester_2/KPI/TravelAgencySystem/TravelAgency.Models/bin/Debug/net10.0/TravelAgency.Models.pdb
+/home/Monstero/Projects/Semester_2/KPI/TravelAgencySystem/TravelAgency.Models/obj/Debug/net10.0/TravelAgency.Models.GeneratedMSBuildEditorConfig.editorconfig
+/home/Monstero/Projects/Semester_2/KPI/TravelAgencySystem/TravelAgency.Models/obj/Debug/net10.0/TravelAgency.Models.AssemblyInfoInputs.cache
+/home/Monstero/Projects/Semester_2/KPI/TravelAgencySystem/TravelAgency.Models/obj/Debug/net10.0/TravelAgency.Models.AssemblyInfo.cs
+/home/Monstero/Projects/Semester_2/KPI/TravelAgencySystem/TravelAgency.Models/obj/Debug/net10.0/TravelAgency.Models.csproj.CoreCompileInputs.cache
+/home/Monstero/Projects/Semester_2/KPI/TravelAgencySystem/TravelAgency.Models/obj/Debug/net10.0/TravelAgency.Models.sourcelink.json
+/home/Monstero/Projects/Semester_2/KPI/TravelAgencySystem/TravelAgency.Models/obj/Debug/net10.0/TravelAgency.Models.dll
+/home/Monstero/Projects/Semester_2/KPI/TravelAgencySystem/TravelAgency.Models/obj/Debug/net10.0/refint/TravelAgency.Models.dll
+/home/Monstero/Projects/Semester_2/KPI/TravelAgencySystem/TravelAgency.Models/obj/Debug/net10.0/TravelAgency.Models.pdb
+/home/Monstero/Projects/Semester_2/KPI/TravelAgencySystem/TravelAgency.Models/obj/Debug/net10.0/ref/TravelAgency.Models.dll

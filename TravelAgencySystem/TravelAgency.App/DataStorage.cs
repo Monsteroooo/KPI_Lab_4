@@ -1,28 +1,19 @@
-// DataStorage.cs — Файлова система (серіалізація / десеріалізація)
-
+﻿using System.IO;
 using System.Text.Json;
+using TravelAgency.Models;
 
-namespace AirlineBooking
+namespace TravelAgency.App
 {
-    // Контейнер для всіх даних, що зберігаються у файлі
-    public class AppData
-    {
-        public List<User> Users { get; set; } = new();
-        public List<Flight> Flights { get; set; } = new();
-        public List<Booking> Bookings { get; set; } = new();
-    }
-
     public static class DataStorage
     {
         private const string FilePath = "data.json";
 
         private static readonly JsonSerializerOptions JsonOptions = new()
         {
-            WriteIndented = true,           // Зручне читання файлу
+            WriteIndented = true,
             Converters = { new System.Text.Json.Serialization.JsonStringEnumConverter() }
         };
 
-        // Завантажити дані з файлу (або створити порожній AppData, якщо файл не існує)
         public static AppData Load()
         {
             if (!File.Exists(FilePath))
@@ -32,7 +23,6 @@ namespace AirlineBooking
             return JsonSerializer.Deserialize<AppData>(json, JsonOptions) ?? new AppData();
         }
 
-        // Зберегти дані у файл
         public static void Save(AppData data)
         {
             string json = JsonSerializer.Serialize(data, JsonOptions);
